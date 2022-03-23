@@ -1,8 +1,10 @@
-Cast & Crew
+# Cast & Crew
 Loved that movie? Wonder whether Cast & Crew have teamed up before?
 Select your movie in this tableau dashboard and find out
 
-Sources/Disclaimer
+## Tableau Dashboard
+
+## Sources/Disclaimer
     IMDb Data
     Information courtesy of IMDb (http://www.imdb.com). Used with permission.
     Icons
