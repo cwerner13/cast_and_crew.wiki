@@ -15,10 +15,11 @@ Select your movie in this tableau dashboard and find out
 ### IMDb Data
 Information courtesy of IMDb (http://www.imdb.com). Used with permission. URL: https://www.imdb.com/interfaces/
 ### Icons
-Golmin Design https://www.iconfinder.com/iconsets/free-daily-icon-set Set name: Ikonate Author: Mikolaj Dobrucki Website: http://www.mikolajdobrucki.com
-Ikonate is available under the MIT.
-
-<a href="https://www.flaticon.com/free-icons/cinema" title="cinema icons">Cinema icons created by Freepik - Flaticon</a>
+* Golmin Design https://www.iconfinder.com/iconsets/free-daily-icon-set 
+* icons.design https://www.iconfinder.com/iconsets/social-23
+* Ikonate Author: Mikolaj Dobrucki Website: http://www.mikolajdobrucki.com Ikonate is available under the MIT.
+* <a href="https://www.flaticon.com/free-icons/cinema" title="cinema icons">Cinema icons created by Freepik - Flaticon</a>
+ 
 
 ### Github Repository`
 Data is extracted from IMDb, transformed and loaded into Tableau Public. Python code in Github repository (https://github.com/cwerner13/cast_and_crew)
