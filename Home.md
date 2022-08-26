@@ -14,6 +14,7 @@ Select your movie in this tableau dashboard and find out
 
 ### IMDb Data
 Information courtesy of IMDb (http://www.imdb.com). Used with permission. URL: https://www.imdb.com/interfaces/
+Festival information by IMDb-Editors (https://www.imdb.com/user/ur23892615)
 ### Icons
 * Golmin Design https://www.iconfinder.com/iconsets/free-daily-icon-set 
 * icons.design https://www.iconfinder.com/iconsets/social-23
@@ -23,4 +24,3 @@ Information courtesy of IMDb (http://www.imdb.com). Used with permission. URL: h
 
 ### Github Repository`
 Data is extracted from IMDb, transformed and loaded into Tableau Public. Python code in Github repository (https://github.com/cwerner13/cast_and_crew)
-Photo by Halter Leo, USFWS on Pixnio
